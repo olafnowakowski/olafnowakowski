@@ -1,5 +1,13 @@
 # 💫 About Me:
-Hi, I'm Olaf<br><br>I'm Junior Data Analyst focused on turning business questions into clear, decision-ready analytics.  <br>My main stack is **SQL, Power BI/Tableu, Python, and Excel**, with a strong interest in **KPI design, reporting logic, and business-facing analytics**.<br><br>What you’ll find on my GitHub<br>- End-to-end analytics case studies<br>- SQL queries for business analysis and reporting<br>- Power BI dashboards with KPI storytelling<br>- Python notebooks for EDA, cleaning, and exports<br>- Lightweight BA artifacts: brief, KPI dictionary, stakeholder notes, and recommendations<br><br>Featured case studies<br>Olist E-Commerce KPI Analysis<br>SQL + Power BI case focused on sales, delivery, and ecommerce performance.<br><br> HR Attrition Dashboard<br>HR analytics project with attrition risk segmentation, dashboarding, and Python support.<br><br Process / SLA Case<br>Operations-focused case on backlog, ageing, SLA tracking, and process insights.<br><br SQL Analytics Playground<br>A growing collection of SQL exercises and business-focused query patterns.<br><br>## Current roadmap<br>I'm currently developing my portfolio across:<br>- Power BI / PL-300 preparation<br>- Advanced SQL for analytics<br>- Python EDA and export workflows<br>- Tableau as a secondary BI lane<br>- DA + BA hybrid project documentation<br><br> Certifications<br>- PL-300<br>- Google Data Analytics<br>- IBM Data Analyst<br><br>## Contact<br>- LinkedIn: https://www.linkedin.com/in/olaf-nowakowski/<br>- Email: olaf.nowakowski13@gmail.com<br>- Portfolio: [your-link]
+Hi, I'm Olaf<br><br>I'm Junior Data Analyst focused on turning business questions into clear, decision-ready analytics.  <br>My main stack is **SQL, Power BI/Tableu, Python, and Excel**, with a strong interest in **KPI design, reporting logic, and business-facing analytics**.<br>
+
+<br>**What you’ll find on my GitHub**<br>- End-to-end analytics case studies<br>- SQL queries for business analysis and reporting<br>- Power BI dashboards with KPI storytelling<br>- Python notebooks for EDA, cleaning, and exports<br>- Lightweight BA artifacts: brief, KPI dictionary, stakeholder notes, and recommendations<br>
+
+**Current roadmap** <br>I'm currently developing my portfolio across:<br>- Power BI / PL-300 preparation<br>- Advanced SQL for analytics<br>- Python EDA and export workflows<br>- Tableau as a secondary BI lane<br>- DA + BA hybrid project documentation<br><br> 
+
+**Certifications (in progress)**<br>- PL-300<br>- Google Data Analytics<br>- IBM Data Analyst<br><br>
+
+**Contact**<br>- LinkedIn: https://www.linkedin.com/in/olaf-nowakowski/<br>- Email: olaf.nowakowski13@gmail.com<br>- Portfolio: [your-link]
 
 
 ## 🌐 Socials:
